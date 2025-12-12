@@ -1,5 +1,9 @@
 
-        async function getProducts() {
+
+
+       
+       
+       async function getProducts() {
             try {
                 const response = await fetch('https://fakestoreapi.com/products');
                 const products = await response.json();
@@ -11,6 +15,10 @@
 
                 const container = document.querySelector('.container');
                 container.innerHTML="";
+                
+                
+                //initialize cart items in local storage
+                let cartItems = [] ;
                 products.forEach(product => {
 
                     //create item continer
@@ -34,8 +42,20 @@
                     const button = document.createElement('button');
                     const buttonImage = document.createElement('img');
                     buttonImage.src = 'statics/add-cart.png'; 
+                    buttonImage.id=product.id;
                     // Add the
-        
+                   
+                   
+                    buttonImage.onclick= function(event){
+                        const id = event.target.id;
+                        const selectedProduct = products.find(p => p.id == id);
+                        cartItems =localStorage.getItem('cartItems') ? JSON.parse( localStorage.getItem('cartItems')) : [];
+                        cartItems.push(selectedProduct);
+                        localStorage.setItem('cartItems', JSON.stringify(cartItems));
+                        console.log('Added to cart:', selectedProduct);
+
+
+                    }
                     button.className = 'cart-btn';
                   
                     button.appendChild(buttonImage)
