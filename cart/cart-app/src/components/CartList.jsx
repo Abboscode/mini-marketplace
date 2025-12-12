@@ -18,7 +18,7 @@ return (
 cartItems.map(item => (
 
     
-<CartItem item ={item} onRemove={onRemove} />    
+<CartItem  item ={item} onRemove={onRemove} />    
 
 ))}</div>)
 

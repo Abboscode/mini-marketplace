@@ -1,12 +1,12 @@
 import './CartItem.css';
 
 
-function CartItem({ item, onRemove }) {
+function CartItem({  item, onRemove }) {
 
    
     return (
 
-        <div className="item-container" >
+        <div className="item-container"  key={item.id} >
             <div className="cart-image-container" >
                 <img src={item.image} alt={item.title} style={{ width: "100px", height: "100px", backgroundColor: "grey" }} />
             </div>

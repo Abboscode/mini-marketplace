@@ -5,9 +5,9 @@
   box-sizing: border-box;
  padding: 10px;
   flex: 1 1 300px;
-  max-width: calc(50% - 20px);
+  width: calc(50% - 20px);
  
-  width: 100%;
+ max-width: 400px;
   margin: 10px;
   border-radius: 8px;
   border: solid 1px #d71717;
