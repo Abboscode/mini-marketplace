@@ -30,11 +30,20 @@
                     price.className = 'price';
                     title.textContent = product.title;
                     price.textContent = '$' + product.price;
-
+                    //create button
+                    const button = document.createElement('button');
+                    const buttonImage = document.createElement('img');
+                    buttonImage.src = 'statics/add-cart.png'; 
+                    // Add the
+        
+                    button.className = 'cart-btn';
                   
+                    button.appendChild(buttonImage)
+
                     itemDiv.appendChild(imageDiv);
                     itemDiv.appendChild(title);
                     itemDiv.appendChild(price);
+                    itemDiv.appendChild(button);
                     container.appendChild(itemDiv);
 
 

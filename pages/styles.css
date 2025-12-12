@@ -15,15 +15,46 @@ font-family: Arial, Helvetica, sans-serif;
 
 
 }
+.nav-products{
+
+   flex-grow: 1;
+}
 a{
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
     text-decoration: none;
     color: white;
 }
+
 a:hover{
     font-style: italic;
     text-decoration: underline;
 }
 
+button img{
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+
+
+
+}
+.cart-btn{
+    background-color:transparent;
+    border: solid 1px black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.cart-btn:hover{
+    background-color: yellow;
+    transition: all 1s ease;
+}
+.bag{
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
 
 .container{
     display: flex;
@@ -40,7 +71,7 @@ a:hover{
     display: flex;
     justify-content: space-evenly;
     flex-direction: row;
-    align-items: center;
+  
     flex-wrap: wrap;
     color: white;
     font-family:Arial, Helvetica, sans-serif;
@@ -48,6 +79,7 @@ a:hover{
     padding: 10px;
     margin-bottom: 10px;
     gap: 10px;
+    min-width: 500px;
 }
 
 .header-title{
